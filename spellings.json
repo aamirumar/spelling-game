@@ -1,0 +1,52 @@
+{
+  "chapters": [
+    {
+      "title": "Chapter 1: Fruits",
+      "icon": "🍎",
+      "words": [
+        { "word": "APPLE", "hint": "🍎" },
+        { "word": "MANGO", "hint": "🥭" },
+        { "word": "GRAPES", "hint": "🍇" },
+        { "word": "BANANA", "hint": "🍌" },
+        { "word": "ORANGE", "hint": "🍊" },
+        { "word": "CHERRY", "hint": "🍒" }
+      ]
+    },
+    {
+      "title": "Chapter 2: Animals",
+      "icon": "🦁",
+      "words": [
+        { "word": "TIGER", "hint": "🐯" },
+        { "word": "MONKEY", "hint": "🐵" },
+        { "word": "RABBIT", "hint": "🐰" },
+        { "word": "ELEPHANT", "hint": "🐘" },
+        { "word": "GIRAFFE", "hint": "🦒" },
+        { "word": "PENGUIN", "hint": "🐧" }
+      ]
+    },
+    {
+      "title": "Chapter 3: School",
+      "icon": "🏫",
+      "words": [
+        { "word": "PENCIL", "hint": "✏️" },
+        { "word": "TEACHER", "hint": "🧑‍🏫" },
+        { "word": "SCHOOL", "hint": "🏫" },
+        { "word": "ERASER", "hint": "🩹" },
+        { "word": "NOTEBOOK", "hint": "📓" },
+        { "word": "CRAYON", "hint": "🖍️" }
+      ]
+    },
+    {
+      "title": "Chapter 4: Nature",
+      "icon": "🌳",
+      "words": [
+        { "word": "FLOWER", "hint": "🌸" },
+        { "word": "RAINBOW", "hint": "🌈" },
+        { "word": "GARDEN", "hint": "🏡" },
+        { "word": "BUTTERFLY", "hint": "🦋" },
+        { "word": "MOUNTAIN", "hint": "⛰️" },
+        { "word": "RIVER", "hint": "🏞️" }
+      ]
+    }
+  ]
+}

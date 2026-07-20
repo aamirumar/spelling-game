@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spelling Star ⭐</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Screen 1: Chapter picker -->
+  <section id="chapter-screen" class="screen active">
+    <h1 class="game-title">⭐ Spelling Star ⭐</h1>
+    <p class="subtitle">What do you want to do?</p>
+    <div class="mode-toggle">
+      <button id="mode-test" class="mode-btn selected">✏️ Spelling Test</button>
+      <button id="mode-read" class="mode-btn">📖 Reading</button>
+    </div>
+    <p class="subtitle">Pick a chapter to play!</p>
+    <div id="chapter-list" class="chapter-list"></div>
+  </section>
+
+  <!-- Screen 2: The spelling test -->
+  <section id="test-screen" class="screen">
+    <header class="test-header">
+      <button id="back-btn" class="small-btn">🏠 Home</button>
+      <div id="progress-stars" class="progress-stars"></div>
+      <div id="score-badge" class="score-badge">⭐ 0</div>
+    </header>
+
+    <div id="hint" class="hint-emoji"></div>
+    <div id="word-slots" class="word-slots"></div>
+    <div id="cheer-msg" class="cheer-msg"></div>
+    <div id="letter-choices" class="letter-choices"></div>
+  </section>
+
+  <!-- Screen: Reading practice -->
+  <section id="reading-screen" class="screen">
+    <header class="test-header">
+      <button id="read-back-btn" class="small-btn">🏠 Home</button>
+      <div id="read-progress" class="score-badge">1 / 1</div>
+    </header>
+
+    <div id="read-hint" class="hint-emoji"></div>
+    <div id="read-word" class="read-word"></div>
+
+    <div class="read-controls">
+      <button id="say-word-btn" class="speak-btn">🔊 Say it!</button>
+      <button id="spell-word-btn" class="speak-btn alt">🔤 Spell it!</button>
+    </div>
+
+    <div class="read-nav">
+      <button id="prev-word-btn" class="nav-btn">⬅️ Back</button>
+      <button id="next-word-btn" class="nav-btn">Next ➡️</button>
+    </div>
+  </section>
+
+  <!-- Screen 3: Chapter finished -->
+  <section id="result-screen" class="screen">
+    <div class="result-card">
+      <div id="result-emoji" class="result-emoji">🏆</div>
+      <h2 id="result-title">Great Job!</h2>
+      <p id="result-score"></p>
+      <div id="result-stars" class="result-stars"></div>
+      <button id="play-again-btn" class="big-btn">Play Again 🔁</button>
+      <button id="home-btn" class="big-btn alt">Chapters 📚</button>
+    </div>
+  </section>
+
+  <!-- Confetti lives here -->
+  <div id="confetti-layer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
