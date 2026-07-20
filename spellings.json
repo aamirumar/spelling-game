@@ -1,67 +1,611 @@
 {
   "chapters": [
     {
-      "title": "Unit 1: My School Day",
+      "title": "1.1 My First Day",
       "icon": "🏫",
       "words": [
+        { "word": "SKIP", "hint": "🤸" },
+        { "word": "RUN", "hint": "🏃" },
+        { "word": "WALK", "hint": "🚶" },
+        { "word": "GRIN", "hint": "😁" },
+        { "word": "BELL", "hint": "🔔" },
+        { "word": "JUMP", "hint": "🦘" },
+        { "word": "PLAY", "hint": "⚽" },
         { "word": "SCHOOL", "hint": "🏫" },
+        { "word": "HURRAY", "hint": "🥳" },
+        { "word": "EVERYONE", "hint": "👥" }
+      ]
+    },
+    {
+      "title": "1.2 Clap Your Hands",
+      "icon": "👏",
+      "words": [
         { "word": "CLAP", "hint": "👏" },
         { "word": "HANDS", "hint": "🙌" },
+        { "word": "HEAD", "hint": "👦" },
+        { "word": "KNEE", "hint": "🦵" },
+        { "word": "SHOE", "hint": "👟" },
+        { "word": "FOOT", "hint": "🦶" },
+        { "word": "NOSE", "hint": "👃" },
+        { "word": "EYES", "hint": "👀" },
+        { "word": "FLOOR", "hint": "🧹" },
+        { "word": "BEND", "hint": "🙇" },
+        { "word": "TURN", "hint": "🔄" },
+        { "word": "STAMP", "hint": "👣" }
+      ]
+    },
+    {
+      "title": "1.4 Let Us Read",
+      "icon": "🔤",
+      "words": [
+        { "word": "GO", "hint": "🟢" },
+        { "word": "UP", "hint": "⬆️" },
+        { "word": "HEN", "hint": "🐔" },
+        { "word": "PEN", "hint": "🖊️" },
+        { "word": "TEN", "hint": "🔟" },
+        { "word": "CAN", "hint": "🥫" },
+        { "word": "MAN", "hint": "👨" },
+        { "word": "VAN", "hint": "🚐" },
+        { "word": "WIN", "hint": "🏆" },
+        { "word": "SUN", "hint": "☀️" },
+        { "word": "FUN", "hint": "🎉" },
+        { "word": "MANGO", "hint": "🥭" },
+        { "word": "PENCIL", "hint": "✏️" },
+        { "word": "WINDOW", "hint": "🪟" },
+        { "word": "POPCORN", "hint": "🍿" },
+        { "word": "SUNDAY", "hint": "📅" }
+      ]
+    },
+    {
+      "title": "1.5 Special Letters",
+      "icon": "✨",
+      "words": [
+        { "word": "BALL", "hint": "🏀" },
+        { "word": "DOG", "hint": "🐶" },
+        { "word": "CUP", "hint": "☕" },
+        { "word": "ICE", "hint": "🧊" },
+        { "word": "TREE", "hint": "🌳" },
+        { "word": "ONION", "hint": "🧅" },
+        { "word": "ZEBRA", "hint": "🦓" },
+        { "word": "UMBRELLA", "hint": "☂️" },
+        { "word": "CAT", "hint": "🐱" },
+        { "word": "FISH", "hint": "🐟" },
+        { "word": "EGG", "hint": "🥚" },
+        { "word": "OWL", "hint": "🦉" }
+      ]
+    },
+    {
+      "title": "1.6 The Rainbow",
+      "icon": "🌈",
+      "words": [
         { "word": "RAINBOW", "hint": "🌈" },
-        { "word": "FAMILY", "hint": "👨‍👩‍👧‍👦" },
+        { "word": "SKY", "hint": "🌤️" },
+        { "word": "CLOUDS", "hint": "☁️" },
+        { "word": "RED", "hint": "🔴" },
+        { "word": "ORANGE", "hint": "🟠" },
+        { "word": "YELLOW", "hint": "🟡" },
+        { "word": "GREEN", "hint": "🟢" },
+        { "word": "BLUE", "hint": "🔵" },
+        { "word": "INDIGO", "hint": "🟦" },
+        { "word": "VIOLET", "hint": "🟪" },
+        { "word": "TRAIN", "hint": "🚆" },
+        { "word": "BOAT", "hint": "⛵" },
+        { "word": "MOON", "hint": "🌙" },
+        { "word": "STAR", "hint": "⭐" }
+      ]
+    },
+    {
+      "title": "1.7 Meet My Family",
+      "icon": "👨‍👩‍👧",
+      "words": [
         { "word": "MOTHER", "hint": "👩" },
         { "word": "FATHER", "hint": "👨" },
-        { "word": "MORNING", "hint": "🌅" },
-        { "word": "FRIEND", "hint": "🤝" },
-        { "word": "SKIP", "hint": "🤸" }
+        { "word": "FAMILY", "hint": "👨‍👩‍👧‍👦" },
+        { "word": "HOME", "hint": "🏠" },
+        { "word": "WELCOME", "hint": "🤗" },
+        { "word": "HELLO", "hint": "👋" },
+        { "word": "MEET", "hint": "🤝" },
+        { "word": "NAME", "hint": "📛" },
+        { "word": "SPECIAL", "hint": "🌟" }
       ]
     },
     {
-      "title": "Unit 2: Play and Home",
+      "title": "1.8 Animal Friends",
+      "icon": "🐰",
+      "words": [
+        { "word": "RABBIT", "hint": "🐰" },
+        { "word": "CAT", "hint": "🐱" },
+        { "word": "DOG", "hint": "🐶" },
+        { "word": "MONKEY", "hint": "🐵" },
+        { "word": "TIGER", "hint": "🐯" },
+        { "word": "DEER", "hint": "🦌" },
+        { "word": "HOP", "hint": "🦘" },
+        { "word": "SWING", "hint": "🐒" },
+        { "word": "FAST", "hint": "⚡" },
+        { "word": "GUARD", "hint": "💂" },
+        { "word": "ANIMAL", "hint": "🦁" }
+      ]
+    },
+    {
+      "title": "1.10 My Daily Routine",
+      "icon": "⏰",
+      "words": [
+        { "word": "BRUSH", "hint": "🪥" },
+        { "word": "TEETH", "hint": "🦷" },
+        { "word": "HAIR", "hint": "💇" },
+        { "word": "BATH", "hint": "🛁" },
+        { "word": "UNIFORM", "hint": "👕" },
+        { "word": "BREAKFAST", "hint": "🍳" },
+        { "word": "HOMEWORK", "hint": "📚" },
+        { "word": "DINNER", "hint": "🍽️" },
+        { "word": "PARK", "hint": "🛝" },
+        { "word": "BED", "hint": "🛏️" },
+        { "word": "STUDY", "hint": "📖" }
+      ]
+    },
+    {
+      "title": "2.1 It's Time to Play",
+      "icon": "🎡",
+      "words": [
+        { "word": "ROUND", "hint": "⭕" },
+        { "word": "GROUND", "hint": "🏞️" },
+        { "word": "FRIENDS", "hint": "👫" },
+        { "word": "NET", "hint": "🥅" },
+        { "word": "PET", "hint": "🐶" },
+        { "word": "MAKE", "hint": "🛠️" },
+        { "word": "WAKE", "hint": "⏰" },
+        { "word": "FEET", "hint": "🦶" },
+        { "word": "SIT", "hint": "🪑" },
+        { "word": "HIT", "hint": "🏏" }
+      ]
+    },
+    {
+      "title": "2.2-2.3 Park and Classroom",
+      "icon": "🧑‍🏫",
+      "words": [
+        { "word": "PARK", "hint": "🛝" },
+        { "word": "SLIDE", "hint": "🎢" },
+        { "word": "TEACHER", "hint": "🧑‍🏫" },
+        { "word": "CLASSROOM", "hint": "🏫" },
+        { "word": "BLACKBOARD", "hint": "⬛" },
+        { "word": "CHART", "hint": "📊" },
+        { "word": "PICTURE", "hint": "🖼️" },
+        { "word": "BOOK", "hint": "📖" },
+        { "word": "KITE", "hint": "🪁" },
+        { "word": "SISTER", "hint": "👧" }
+      ]
+    },
+    {
+      "title": "2.4 My House",
       "icon": "🏠",
       "words": [
-        { "word": "PLAY", "hint": "⚽" },
-        { "word": "PARK", "hint": "🛝" },
-        { "word": "PENCIL", "hint": "✏️" },
         { "word": "HOUSE", "hint": "🏠" },
+        { "word": "KITCHEN", "hint": "🍳" },
         { "word": "GARDEN", "hint": "🏡" },
-        { "word": "FLOWER", "hint": "🌸" },
-        { "word": "LADYBUG", "hint": "🐞" },
-        { "word": "TRAIN", "hint": "🚆" },
-        { "word": "WEATHER", "hint": "⛅" },
-        { "word": "SORRY", "hint": "😔" }
+        { "word": "BEDROOM", "hint": "🛏️" },
+        { "word": "POT", "hint": "🍲" },
+        { "word": "CUP", "hint": "☕" },
+        { "word": "JAR", "hint": "🫙" },
+        { "word": "PLATE", "hint": "🍽️" },
+        { "word": "GLASS", "hint": "🥛" },
+        { "word": "BOWL", "hint": "🥣" },
+        { "word": "KNIFE", "hint": "🔪" },
+        { "word": "CLOCK", "hint": "🕐" }
       ]
     },
     {
-      "title": "Unit 3: Animal Stories",
+      "title": "2.5 Weather",
+      "icon": "⛅",
+      "words": [
+        { "word": "WEATHER", "hint": "⛅" },
+        { "word": "SUNNY", "hint": "☀️" },
+        { "word": "CLOUDY", "hint": "☁️" },
+        { "word": "RAINY", "hint": "🌧️" },
+        { "word": "FOGGY", "hint": "🌫️" },
+        { "word": "COOL", "hint": "😎" },
+        { "word": "DAY", "hint": "🌞" }
+      ]
+    },
+    {
+      "title": "2.6 Magic Words",
+      "icon": "🙏",
+      "words": [
+        { "word": "SORRY", "hint": "😔" },
+        { "word": "THANK", "hint": "🙏" },
+        { "word": "WELCOME", "hint": "🤗" },
+        { "word": "PLEASE", "hint": "🥺" },
+        { "word": "EXCUSE", "hint": "🙇" },
+        { "word": "MORNING", "hint": "🌅" },
+        { "word": "BIRTHDAY", "hint": "🎂" },
+        { "word": "CHOCOLATE", "hint": "🍫" },
+        { "word": "SURE", "hint": "👍" },
+        { "word": "LATE", "hint": "⏰" }
+      ]
+    },
+    {
+      "title": "2.7 Things I Do",
+      "icon": "🧹",
+      "words": [
+        { "word": "POLISH", "hint": "✨" },
+        { "word": "SHOE", "hint": "👟" },
+        { "word": "DOOR", "hint": "🚪" },
+        { "word": "FLOOR", "hint": "🧹" },
+        { "word": "GATE", "hint": "🚧" },
+        { "word": "PLATE", "hint": "🍽️" },
+        { "word": "WASH", "hint": "🧼" },
+        { "word": "MIX", "hint": "🥣" },
+        { "word": "COOK", "hint": "👨‍🍳" },
+        { "word": "CLEAN", "hint": "🧽" },
+        { "word": "HELP", "hint": "🤝" }
+      ]
+    },
+    {
+      "title": "2.8 Classroom Library",
+      "icon": "📚",
+      "words": [
+        { "word": "LIBRARY", "hint": "📚" },
+        { "word": "BOOK", "hint": "📖" },
+        { "word": "STORY", "hint": "📜" },
+        { "word": "POETRY", "hint": "✍️" },
+        { "word": "PICTURE", "hint": "🖼️" },
+        { "word": "BOOKMARK", "hint": "🔖" },
+        { "word": "PAPER", "hint": "📄" },
+        { "word": "DESIGN", "hint": "🎨" },
+        { "word": "COLOUR", "hint": "🖍️" },
+        { "word": "WEEK", "hint": "📅" }
+      ]
+    },
+    {
+      "title": "2.9 Our Vehicles",
+      "icon": "🚗",
+      "words": [
+        { "word": "BUS", "hint": "🚌" },
+        { "word": "CAR", "hint": "🚗" },
+        { "word": "VAN", "hint": "🚐" },
+        { "word": "TRUCK", "hint": "🚚" },
+        { "word": "TRAIN", "hint": "🚆" },
+        { "word": "METRO", "hint": "🚇" },
+        { "word": "BOAT", "hint": "⛵" },
+        { "word": "SHIP", "hint": "🚢" },
+        { "word": "SCOOTER", "hint": "🛵" },
+        { "word": "BICYCLE", "hint": "🚲" },
+        { "word": "AEROPLANE", "hint": "✈️" },
+        { "word": "HELICOPTER", "hint": "🚁" }
+      ]
+    },
+    {
+      "title": "2.10 Himani and the Ladybug",
+      "icon": "🐞",
+      "words": [
+        { "word": "LADYBUG", "hint": "🐞" },
+        { "word": "GARDEN", "hint": "🏡" },
+        { "word": "JAR", "hint": "🫙" },
+        { "word": "HOLES", "hint": "🕳️" },
+        { "word": "LEAVES", "hint": "🍃" },
+        { "word": "HOME", "hint": "🏠" },
+        { "word": "EVENING", "hint": "🌆" },
+        { "word": "FRIEND", "hint": "🤝" }
+      ]
+    },
+    {
+      "title": "2.11 My Flower",
+      "icon": "🌸",
+      "words": [
+        { "word": "SEED", "hint": "🌱" },
+        { "word": "POT", "hint": "🪴" },
+        { "word": "SUNSHINE", "hint": "☀️" },
+        { "word": "FLOWER", "hint": "🌸" },
+        { "word": "GROW", "hint": "🌿" },
+        { "word": "WAIT", "hint": "⏳" },
+        { "word": "WATCH", "hint": "👀" },
+        { "word": "HELLO", "hint": "👋" }
+      ]
+    },
+    {
+      "title": "2.12 Festivals",
+      "icon": "🪔",
+      "words": [
+        { "word": "FESTIVAL", "hint": "🎊" },
+        { "word": "DIWALI", "hint": "🪔" },
+        { "word": "LAMPS", "hint": "🪔" },
+        { "word": "LANTERN", "hint": "🏮" },
+        { "word": "RANGOLI", "hint": "🎨" },
+        { "word": "CLOTHES", "hint": "👕" },
+        { "word": "BLESSINGS", "hint": "🙏" },
+        { "word": "FAMILY", "hint": "👨‍👩‍👧‍👦" },
+        { "word": "MORNING", "hint": "🌅" }
+      ]
+    },
+    {
+      "title": "3.1 Opposites",
+      "icon": "↔️",
+      "words": [
+        { "word": "YES", "hint": "👍" },
+        { "word": "NO", "hint": "👎" },
+        { "word": "STOP", "hint": "🛑" },
+        { "word": "GO", "hint": "🟢" },
+        { "word": "FAST", "hint": "⚡" },
+        { "word": "SLOW", "hint": "🐌" },
+        { "word": "DAY", "hint": "🌞" },
+        { "word": "NIGHT", "hint": "🌙" },
+        { "word": "HOT", "hint": "🔥" },
+        { "word": "COLD", "hint": "🧊" },
+        { "word": "BIG", "hint": "🐘" },
+        { "word": "SMALL", "hint": "🐜" },
+        { "word": "WET", "hint": "💧" },
+        { "word": "DRY", "hint": "🏜️" }
+      ]
+    },
+    {
+      "title": "3.2 Suyog Makes Friends",
+      "icon": "🪁",
+      "words": [
+        { "word": "KITE", "hint": "🪁" },
+        { "word": "DOLL", "hint": "🪆" },
+        { "word": "GAME", "hint": "🎮" },
+        { "word": "SAND", "hint": "🏖️" },
+        { "word": "CASTLE", "hint": "🏰" },
+        { "word": "FRIENDS", "hint": "👫" },
+        { "word": "TOGETHER", "hint": "🤝" },
+        { "word": "HAPPY", "hint": "😊" }
+      ]
+    },
+    {
+      "title": "3.3 The Fox and the Crow",
       "icon": "🦊",
       "words": [
         { "word": "FOX", "hint": "🦊" },
         { "word": "CROW", "hint": "🐦‍⬛" },
-        { "word": "CHEESE", "hint": "🧀" },
-        { "word": "SQUIRREL", "hint": "🐿️" },
-        { "word": "MONKEY", "hint": "🐵" },
-        { "word": "KITTY", "hint": "🐱" },
-        { "word": "MARKET", "hint": "🛒" },
-        { "word": "DOCTOR", "hint": "🧑‍⚕️" },
-        { "word": "BOOK", "hint": "📖" },
-        { "word": "HONEY", "hint": "🍯" }
+        { "word": "FISH", "hint": "🐟" },
+        { "word": "BASKET", "hint": "🧺" },
+        { "word": "TREE", "hint": "🌳" },
+        { "word": "SING", "hint": "🎤" },
+        { "word": "BEAK", "hint": "🐤" }
       ]
     },
     {
-      "title": "Unit 4: Fun Adventures",
-      "icon": "🚀",
+      "title": "3.4-3.5 Books Are Friends",
+      "icon": "📖",
+      "words": [
+        { "word": "BOOK", "hint": "📖" },
+        { "word": "CHEESE", "hint": "🧀" },
+        { "word": "READ", "hint": "🤓" },
+        { "word": "BOOKSHELF", "hint": "📚" },
+        { "word": "STUDENT", "hint": "🧑‍🎓" },
+        { "word": "PEOPLE", "hint": "👥" },
+        { "word": "PLACES", "hint": "🗺️" },
+        { "word": "WORLD", "hint": "🌍" },
+        { "word": "SHARE", "hint": "🤲" }
+      ]
+    },
+    {
+      "title": "3.6 Raghu Goes to the Market",
+      "icon": "🛒",
+      "words": [
+        { "word": "MARKET", "hint": "🛒" },
+        { "word": "COW", "hint": "🐄" },
+        { "word": "GRASS", "hint": "🌿" },
+        { "word": "BANK", "hint": "🏦" },
+        { "word": "SPARROW", "hint": "🐦" },
+        { "word": "PIGEON", "hint": "🕊️" },
+        { "word": "GRAINS", "hint": "🌾" },
+        { "word": "SHOP", "hint": "🏪" },
+        { "word": "BUY", "hint": "💰" }
+      ]
+    },
+    {
+      "title": "3.7 The Squirrel",
+      "icon": "🐿️",
+      "words": [
+        { "word": "SQUIRREL", "hint": "🐿️" },
+        { "word": "TAIL", "hint": "🐒" },
+        { "word": "FEATHER", "hint": "🪶" },
+        { "word": "SAIL", "hint": "⛵" },
+        { "word": "SHELL", "hint": "🥜" },
+        { "word": "GROUND", "hint": "🏞️" },
+        { "word": "SUPPER", "hint": "🍽️" },
+        { "word": "TREETOP", "hint": "🌳" }
+      ]
+    },
+    {
+      "title": "3.8 Alia Falls Sick",
+      "icon": "🧑‍⚕️",
+      "words": [
+        { "word": "DOCTOR", "hint": "🧑‍⚕️" },
+        { "word": "FEVER", "hint": "🤒" },
+        { "word": "COUGH", "hint": "🤧" },
+        { "word": "COLD", "hint": "🥶" },
+        { "word": "MEDICINE", "hint": "💊" },
+        { "word": "GRAPES", "hint": "🍇" },
+        { "word": "WATERMELON", "hint": "🍉" },
+        { "word": "CHERRY", "hint": "🍒" },
+        { "word": "PINEAPPLE", "hint": "🍍" },
+        { "word": "MANGO", "hint": "🥭" },
+        { "word": "PAPAYA", "hint": "🍈" }
+      ]
+    },
+    {
+      "title": "3.9 The Ant and the Grasshopper",
+      "icon": "🐜",
+      "words": [
+        { "word": "ANT", "hint": "🐜" },
+        { "word": "GRASSHOPPER", "hint": "🦗" },
+        { "word": "SUMMER", "hint": "☀️" },
+        { "word": "WINTER", "hint": "❄️" },
+        { "word": "FOOD", "hint": "🍲" },
+        { "word": "WORK", "hint": "💪" },
+        { "word": "HUNGRY", "hint": "🤤" },
+        { "word": "FRIENDS", "hint": "👫" }
+      ]
+    },
+    {
+      "title": "3.10 Minku, the Monkey",
+      "icon": "🐵",
+      "words": [
+        { "word": "MONKEY", "hint": "🐵" },
+        { "word": "LAKE", "hint": "🏞️" },
+        { "word": "BEES", "hint": "🐝" },
+        { "word": "HONEY", "hint": "🍯" },
+        { "word": "WINGS", "hint": "🪽" },
+        { "word": "WATER", "hint": "💧" },
+        { "word": "QUEEN", "hint": "👑" },
+        { "word": "LUCKY", "hint": "🍀" },
+        { "word": "KIND", "hint": "💛" }
+      ]
+    },
+    {
+      "title": "3.11 My Kitty Cat",
+      "icon": "🐱",
+      "words": [
+        { "word": "KITTY", "hint": "🐱" },
+        { "word": "BLACK", "hint": "⚫" },
+        { "word": "WHITE", "hint": "⚪" },
+        { "word": "SLEEP", "hint": "😴" },
+        { "word": "NIGHT", "hint": "🌙" },
+        { "word": "FOOD", "hint": "🍲" },
+        { "word": "CHAIR", "hint": "🪑" },
+        { "word": "REST", "hint": "🛋️" },
+        { "word": "PET", "hint": "🐾" }
+      ]
+    },
+    {
+      "title": "4.1 A Boy Went Walking",
+      "icon": "🚶",
+      "words": [
+        { "word": "STORE", "hint": "🏪" },
+        { "word": "PENCILS", "hint": "✏️" },
+        { "word": "FLOOR", "hint": "🧹" },
+        { "word": "WHISTLE", "hint": "🎵" },
+        { "word": "TUNE", "hint": "🎶" },
+        { "word": "DANCE", "hint": "💃" },
+        { "word": "WALK", "hint": "🚶" },
+        { "word": "PACK", "hint": "🎒" },
+        { "word": "LITTLE", "hint": "🤏" },
+        { "word": "ROOM", "hint": "🚪" }
+      ]
+    },
+    {
+      "title": "4.2 Harry, the Hippo",
+      "icon": "🦛",
       "words": [
         { "word": "HIPPO", "hint": "🦛" },
+        { "word": "ZOO", "hint": "🦁" },
+        { "word": "POND", "hint": "🪷" },
+        { "word": "SWIM", "hint": "🏊" },
+        { "word": "APPLES", "hint": "🍎" },
+        { "word": "CABBAGE", "hint": "🥬" },
+        { "word": "RIVER", "hint": "🏞️" },
+        { "word": "JUNGLE", "hint": "🌴" },
+        { "word": "TREES", "hint": "🌳" },
+        { "word": "HOME", "hint": "🏠" }
+      ]
+    },
+    {
+      "title": "4.3 Singing is Fun!",
+      "icon": "🎤",
+      "words": [
+        { "word": "SINGING", "hint": "🎤" },
+        { "word": "BUTTER", "hint": "🧈" },
+        { "word": "BITTER", "hint": "😖" },
+        { "word": "BATTER", "hint": "🥞" },
+        { "word": "BETTER", "hint": "👍" },
+        { "word": "BALLOON", "hint": "🎈" },
+        { "word": "CHOCOLATE", "hint": "🍫" },
+        { "word": "FUN", "hint": "🎉" }
+      ]
+    },
+    {
+      "title": "4.4 A Walk in Nature",
+      "icon": "🌳",
+      "words": [
+        { "word": "NATURE", "hint": "🌳" },
+        { "word": "FOREST", "hint": "🌲" },
+        { "word": "FOX", "hint": "🦊" },
+        { "word": "RABBIT", "hint": "🐰" },
+        { "word": "SNAKE", "hint": "🐍" },
+        { "word": "TORTOISE", "hint": "🐢" },
+        { "word": "BUSH", "hint": "🌿" },
+        { "word": "GREEN", "hint": "🟢" },
+        { "word": "CUTE", "hint": "🥰" },
+        { "word": "SLOW", "hint": "🐌" }
+      ]
+    },
+    {
+      "title": "4.5 The Elephant and the Ants",
+      "icon": "🐘",
+      "words": [
         { "word": "ELEPHANT", "hint": "🐘" },
         { "word": "ANTS", "hint": "🐜" },
+        { "word": "ANTHILL", "hint": "🏔️" },
+        { "word": "BANANA", "hint": "🍌" },
+        { "word": "LEAVES", "hint": "🍃" },
+        { "word": "LESSON", "hint": "🎓" },
+        { "word": "SORRY", "hint": "😔" },
+        { "word": "TRUMPET", "hint": "🎺" },
+        { "word": "MISTAKE", "hint": "❌" }
+      ]
+    },
+    {
+      "title": "4.6 Off to Mars!",
+      "icon": "🚀",
+      "words": [
         { "word": "MARS", "hint": "🪐" },
-        { "word": "GIFT", "hint": "🎁" },
-        { "word": "SUMMER", "hint": "☀️" },
-        { "word": "SINGING", "hint": "🎤" },
-        { "word": "NATURE", "hint": "🌳" },
+        { "word": "ROCKET", "hint": "🚀" },
+        { "word": "BROOM", "hint": "🧹" },
+        { "word": "HELMET", "hint": "⛑️" },
+        { "word": "SPACE", "hint": "🌌" },
+        { "word": "SHOES", "hint": "👟" },
+        { "word": "BEAR", "hint": "🐻" },
+        { "word": "KITCHEN", "hint": "🍳" },
+        { "word": "ADVENTURE", "hint": "🗺️" },
+        { "word": "PLANETS", "hint": "🌍" }
+      ]
+    },
+    {
+      "title": "4.7 Honest Abhi",
+      "icon": "😇",
+      "words": [
+        { "word": "HONEST", "hint": "😇" },
+        { "word": "PARENTS", "hint": "👨‍👩‍👦" },
+        { "word": "HABITS", "hint": "✅" },
+        { "word": "PERSON", "hint": "🧍" },
+        { "word": "PENCIL", "hint": "✏️" },
+        { "word": "BOX", "hint": "📦" },
+        { "word": "BEAUTIFUL", "hint": "🌺" },
         { "word": "HAPPY", "hint": "😊" },
-        { "word": "WALK", "hint": "🚶" }
+        { "word": "GOOD", "hint": "👍" }
+      ]
+    },
+    {
+      "title": "4.8-4.9 A Gift for Mother",
+      "icon": "🎁",
+      "words": [
+        { "word": "GIFT", "hint": "🎁" },
+        { "word": "BIRTHDAY", "hint": "🎂" },
+        { "word": "MONEY", "hint": "💰" },
+        { "word": "MARKET", "hint": "🛒" },
+        { "word": "CARD", "hint": "💌" },
+        { "word": "GREETING", "hint": "💐" },
+        { "word": "SPECIAL", "hint": "🌟" },
+        { "word": "HUG", "hint": "🤗" },
+        { "word": "CLIPS", "hint": "🖇️" }
+      ]
+    },
+    {
+      "title": "4.10-4.11 Summer Holidays",
+      "icon": "☀️",
+      "words": [
+        { "word": "SUMMER", "hint": "☀️" },
+        { "word": "HOLIDAYS", "hint": "🏖️" },
+        { "word": "COOKOUT", "hint": "🍔" },
+        { "word": "CRICKET", "hint": "🏏" },
+        { "word": "BICYCLE", "hint": "🚲" },
+        { "word": "SUNRISE", "hint": "🌅" },
+        { "word": "BEACH", "hint": "🌊" },
+        { "word": "PICNIC", "hint": "🧺" },
+        { "word": "SWIMMING", "hint": "🏊" },
+        { "word": "KITES", "hint": "🪁" },
+        { "word": "FAMILY", "hint": "👨‍👩‍👧‍👦" }
       ]
     },
     {
