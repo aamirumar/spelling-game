@@ -20,18 +20,18 @@
       "title": "1.2 Clap Your Hands",
       "icon": "👏",
       "words": [
-        { "word": "CLAP", "hint": "👏" },
-        { "word": "HANDS", "hint": "🙌" },
-        { "word": "HEAD", "hint": "👦" },
-        { "word": "KNEE", "hint": "🦵" },
-        { "word": "SHOE", "hint": "👟" },
-        { "word": "FOOT", "hint": "🦶" },
-        { "word": "NOSE", "hint": "👃" },
-        { "word": "EYES", "hint": "👀" },
-        { "word": "FLOOR", "hint": "🧹" },
-        { "word": "BEND", "hint": "🙇" },
-        { "word": "TURN", "hint": "🔄" },
-        { "word": "STAMP", "hint": "👣" }
+        { "word": "CLAP", "hint": "👏", "sentence": "We clap for the winner." },
+        { "word": "HANDS", "hint": "🙌", "sentence": "Wash your hands before lunch." },
+        { "word": "HEAD", "hint": "👦", "sentence": "I wear a cap on my head." },
+        { "word": "KNEE", "hint": "🦵", "sentence": "The ball bounced off my knee." },
+        { "word": "SHOE", "hint": "👟", "sentence": "Put on your shoe and come out." },
+        { "word": "FOOT", "hint": "🦶", "sentence": "I can hop on one foot." },
+        { "word": "NOSE", "hint": "👃", "sentence": "I smell flowers with my nose." },
+        { "word": "EYES", "hint": "👀", "sentence": "I see the stars with my eyes." },
+        { "word": "FLOOR", "hint": "🧹", "sentence": "The toy car is on the floor." },
+        { "word": "BEND", "hint": "🙇", "sentence": "Bend down and pick up the ball." },
+        { "word": "TURN", "hint": "🔄", "sentence": "Turn around and look at me." },
+        { "word": "STAMP", "hint": "👣", "sentence": "The dancers stamp their feet." }
       ]
     },
     {

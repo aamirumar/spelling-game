@@ -16,8 +16,12 @@
       <button id="mode-test" class="mode-btn selected">✏️ Spelling Test</button>
       <button id="mode-read" class="mode-btn">📖 Reading</button>
       <button id="mode-listen" class="mode-btn">👂 Listen &amp; Spell</button>
+      <button id="mode-journey" class="mode-btn">🎓 Full Lesson</button>
+      <button id="mode-slice" class="mode-btn">🔪 Slice</button>
+      <button id="mode-snake" class="mode-btn">🐍 Snake</button>
+      <button id="mode-monkey" class="mode-btn">🐒 Jump</button>
     </div>
-    <p class="subtitle">Pick a chapter to play!</p>
+    <p class="subtitle">Pick a lesson to play!</p>
     <div id="chapter-list" class="chapter-list"></div>
   </section>
 
@@ -50,15 +54,84 @@
     <div id="listen-tiles" class="letter-choices"></div>
   </section>
 
-  <!-- Screen: Reading practice -->
+  <!-- Screen: Jumping monkey -->
+  <section id="monkey-screen" class="screen">
+    <header class="test-header">
+      <button id="monkey-back-btn" class="small-btn">🏠 Home</button>
+      <div id="monkey-progress" class="progress-stars"></div>
+      <div id="monkey-score" class="score-badge">⭐ 0</div>
+    </header>
+
+    <div class="slice-top">
+      <div id="monkey-hint" class="slice-hint"></div>
+      <div id="monkey-word" class="slice-word-row"></div>
+    </div>
+    <div id="monkey-cheer" class="cheer-msg"></div>
+
+    <div id="monkey-area" class="monkey-area">
+      <div class="monkey-clouds">☁️ ☁️ ☁️</div>
+      <div id="monkey-player" class="monkey-player">🐵</div>
+      <div class="monkey-ground"></div>
+    </div>
+
+    <button id="monkey-jump-btn" class="speak-btn">⬆️ JUMP!</button>
+  </section>
+
+  <!-- Screen: Snake spelling -->
+  <section id="snake-screen" class="screen">
+    <header class="test-header">
+      <button id="snake-back-btn" class="small-btn">🏠 Home</button>
+      <div id="snake-progress" class="progress-stars"></div>
+      <div id="snake-score" class="score-badge">⭐ 0</div>
+    </header>
+
+    <div class="slice-top">
+      <div id="snake-hint" class="slice-hint"></div>
+      <div id="snake-word" class="slice-word-row"></div>
+    </div>
+    <div id="snake-cheer" class="cheer-msg"></div>
+    <div id="snake-area" class="snake-area"></div>
+
+    <div class="dpad">
+      <button class="dpad-btn" data-dir="up">⬆️</button>
+      <div class="dpad-mid">
+        <button class="dpad-btn" data-dir="left">⬅️</button>
+        <button class="dpad-btn" data-dir="down">⬇️</button>
+        <button class="dpad-btn" data-dir="right">➡️</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screen: Slice the letters -->
+  <section id="slice-screen" class="screen">
+    <header class="test-header">
+      <button id="slice-back-btn" class="small-btn">🏠 Home</button>
+      <div id="slice-progress" class="progress-stars"></div>
+      <div id="slice-score" class="score-badge">⭐ 0</div>
+    </header>
+
+    <div class="slice-top">
+      <div id="slice-hint" class="slice-hint"></div>
+      <div id="slice-word" class="slice-word-row"></div>
+    </div>
+    <label class="slice-option">
+      <input type="checkbox" id="slice-random"> 🔀 Mix the letters
+    </label>
+    <div id="slice-cheer" class="cheer-msg"></div>
+    <div id="slice-area" class="slice-area"></div>
+  </section>
+
+  <!-- Screen: Learn (word cards) -->
   <section id="reading-screen" class="screen">
     <header class="test-header">
       <button id="read-back-btn" class="small-btn">🏠 Home</button>
+      <div class="stage-badge">📖 Learn</div>
       <div id="read-progress" class="score-badge">1 / 1</div>
     </header>
 
     <div id="read-hint" class="hint-emoji"></div>
     <div id="read-word" class="read-word"></div>
+    <p id="read-sentence" class="read-sentence"></p>
 
     <div class="read-controls">
       <button id="say-word-btn" class="speak-btn">🔊 Say it!</button>
@@ -78,8 +151,9 @@
       <h2 id="result-title">Great Job!</h2>
       <p id="result-score"></p>
       <div id="result-stars" class="result-stars"></div>
-      <button id="play-again-btn" class="big-btn">Play Again 🔁</button>
-      <button id="home-btn" class="big-btn alt">Chapters 📚</button>
+      <button id="next-stage-btn" class="big-btn">Next ➡️</button>
+      <button id="play-again-btn" class="big-btn alt">Try Again 🔁</button>
+      <button id="home-btn" class="big-btn alt">Lessons 📚</button>
     </div>
   </section>
 
