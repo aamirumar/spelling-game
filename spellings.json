@@ -1,7 +1,71 @@
 {
   "chapters": [
     {
-      "title": "Chapter 1: Fruits",
+      "title": "Unit 1: My School Day",
+      "icon": "🏫",
+      "words": [
+        { "word": "SCHOOL", "hint": "🏫" },
+        { "word": "CLAP", "hint": "👏" },
+        { "word": "HANDS", "hint": "🙌" },
+        { "word": "RAINBOW", "hint": "🌈" },
+        { "word": "FAMILY", "hint": "👨‍👩‍👧‍👦" },
+        { "word": "MOTHER", "hint": "👩" },
+        { "word": "FATHER", "hint": "👨" },
+        { "word": "MORNING", "hint": "🌅" },
+        { "word": "FRIEND", "hint": "🤝" },
+        { "word": "SKIP", "hint": "🤸" }
+      ]
+    },
+    {
+      "title": "Unit 2: Play and Home",
+      "icon": "🏠",
+      "words": [
+        { "word": "PLAY", "hint": "⚽" },
+        { "word": "PARK", "hint": "🛝" },
+        { "word": "PENCIL", "hint": "✏️" },
+        { "word": "HOUSE", "hint": "🏠" },
+        { "word": "GARDEN", "hint": "🏡" },
+        { "word": "FLOWER", "hint": "🌸" },
+        { "word": "LADYBUG", "hint": "🐞" },
+        { "word": "TRAIN", "hint": "🚆" },
+        { "word": "WEATHER", "hint": "⛅" },
+        { "word": "SORRY", "hint": "😔" }
+      ]
+    },
+    {
+      "title": "Unit 3: Animal Stories",
+      "icon": "🦊",
+      "words": [
+        { "word": "FOX", "hint": "🦊" },
+        { "word": "CROW", "hint": "🐦‍⬛" },
+        { "word": "CHEESE", "hint": "🧀" },
+        { "word": "SQUIRREL", "hint": "🐿️" },
+        { "word": "MONKEY", "hint": "🐵" },
+        { "word": "KITTY", "hint": "🐱" },
+        { "word": "MARKET", "hint": "🛒" },
+        { "word": "DOCTOR", "hint": "🧑‍⚕️" },
+        { "word": "BOOK", "hint": "📖" },
+        { "word": "HONEY", "hint": "🍯" }
+      ]
+    },
+    {
+      "title": "Unit 4: Fun Adventures",
+      "icon": "🚀",
+      "words": [
+        { "word": "HIPPO", "hint": "🦛" },
+        { "word": "ELEPHANT", "hint": "🐘" },
+        { "word": "ANTS", "hint": "🐜" },
+        { "word": "MARS", "hint": "🪐" },
+        { "word": "GIFT", "hint": "🎁" },
+        { "word": "SUMMER", "hint": "☀️" },
+        { "word": "SINGING", "hint": "🎤" },
+        { "word": "NATURE", "hint": "🌳" },
+        { "word": "HAPPY", "hint": "😊" },
+        { "word": "WALK", "hint": "🚶" }
+      ]
+    },
+    {
+      "title": "Extra: Fruits",
       "icon": "🍎",
       "words": [
         { "word": "APPLE", "hint": "🍎" },
@@ -13,39 +77,15 @@
       ]
     },
     {
-      "title": "Chapter 2: Animals",
+      "title": "Extra: Animals",
       "icon": "🦁",
       "words": [
         { "word": "TIGER", "hint": "🐯" },
-        { "word": "MONKEY", "hint": "🐵" },
         { "word": "RABBIT", "hint": "🐰" },
-        { "word": "ELEPHANT", "hint": "🐘" },
         { "word": "GIRAFFE", "hint": "🦒" },
-        { "word": "PENGUIN", "hint": "🐧" }
-      ]
-    },
-    {
-      "title": "Chapter 3: School",
-      "icon": "🏫",
-      "words": [
-        { "word": "PENCIL", "hint": "✏️" },
-        { "word": "TEACHER", "hint": "🧑‍🏫" },
-        { "word": "SCHOOL", "hint": "🏫" },
-        { "word": "ERASER", "hint": "🩹" },
-        { "word": "NOTEBOOK", "hint": "📓" },
-        { "word": "CRAYON", "hint": "🖍️" }
-      ]
-    },
-    {
-      "title": "Chapter 4: Nature",
-      "icon": "🌳",
-      "words": [
-        { "word": "FLOWER", "hint": "🌸" },
-        { "word": "RAINBOW", "hint": "🌈" },
-        { "word": "GARDEN", "hint": "🏡" },
-        { "word": "BUTTERFLY", "hint": "🦋" },
-        { "word": "MOUNTAIN", "hint": "⛰️" },
-        { "word": "RIVER", "hint": "🏞️" }
+        { "word": "PENGUIN", "hint": "🐧" },
+        { "word": "DOG", "hint": "🐶" },
+        { "word": "FISH", "hint": "🐟" }
       ]
     }
   ]

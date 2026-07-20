@@ -15,6 +15,7 @@
     <div class="mode-toggle">
       <button id="mode-test" class="mode-btn selected">✏️ Spelling Test</button>
       <button id="mode-read" class="mode-btn">📖 Reading</button>
+      <button id="mode-listen" class="mode-btn">👂 Listen &amp; Spell</button>
     </div>
     <p class="subtitle">Pick a chapter to play!</p>
     <div id="chapter-list" class="chapter-list"></div>
@@ -32,6 +33,21 @@
     <div id="word-slots" class="word-slots"></div>
     <div id="cheer-msg" class="cheer-msg"></div>
     <div id="letter-choices" class="letter-choices"></div>
+  </section>
+
+  <!-- Screen: Listen & Spell (dictation) -->
+  <section id="listen-screen" class="screen">
+    <header class="test-header">
+      <button id="listen-back-btn" class="small-btn">🏠 Home</button>
+      <div id="listen-progress" class="progress-stars"></div>
+      <div id="listen-score" class="score-badge">⭐ 0</div>
+    </header>
+
+    <div id="listen-hint" class="hint-emoji"></div>
+    <button id="listen-replay-btn" class="speak-btn">🔊 Hear the word</button>
+    <div id="listen-slots" class="word-slots"></div>
+    <div id="listen-cheer" class="cheer-msg"></div>
+    <div id="listen-tiles" class="letter-choices"></div>
   </section>
 
   <!-- Screen: Reading practice -->

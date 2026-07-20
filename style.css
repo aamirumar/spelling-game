@@ -271,6 +271,10 @@ body {
   color: #14532d;
   animation: flyUp .5s forwards;
 }
+.letter-btn.used {
+  visibility: hidden;
+  pointer-events: none;
+}
 
 /* ---------- Result screen ---------- */
 .result-card {

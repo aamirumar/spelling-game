@@ -22,8 +22,9 @@ const CONFETTI_EMOJI = ["🎉", "⭐", "🌟", "✨", "🎊", "💛", "💜"];
 
 let chapters = [];
 let currentChapter = null;
-let mode = "test"; // "test" or "read"
+let mode = "test"; // "test", "read" or "listen"
 let readIndex = 0;
+let fillIndex = 0; // next slot to fill in Listen & Spell
 let wordQueue = [];
 let wordIndex = 0;
 let score = 0;
@@ -61,7 +62,11 @@ function renderChapters() {
     const btn = document.createElement("button");
     btn.className = "chapter-btn";
     btn.innerHTML = `<span class="chap-icon">${chap.icon || "📖"}</span><span>${chap.title}</span>`;
-    btn.onclick = () => (mode === "read" ? startReading(chap) : startChapter(chap));
+    btn.onclick = () => {
+      if (mode === "read") startReading(chap);
+      else if (mode === "listen") startListen(chap);
+      else startChapter(chap);
+    };
     list.appendChild(btn);
   });
 }
@@ -162,6 +167,95 @@ function updateProgress() {
 
 function updateScore() {
   $("score-badge").textContent = `⭐ ${score}`;
+}
+
+// ---------- Listen & Spell (dictation) ----------
+function startListen(chapter) {
+  currentChapter = chapter;
+  wordQueue = shuffle([...chapter.words]);
+  wordIndex = 0;
+  score = 0;
+  showScreen("listen-screen");
+  nextListenWord();
+}
+
+function nextListenWord() {
+  if (wordIndex >= wordQueue.length) {
+    showResults();
+    return;
+  }
+  locked = false;
+  fillIndex = 0;
+  $("listen-cheer").textContent = "";
+  const { word, hint } = wordQueue[wordIndex];
+  $("listen-hint").textContent = hint || "❓";
+  $("listen-score").textContent = `⭐ ${score}`;
+
+  let stars = "";
+  for (let i = 0; i < wordQueue.length; i++) stars += i < wordIndex ? "⭐" : "☆";
+  $("listen-progress").textContent = stars;
+
+  // Empty slots — the child cannot see the word, only hear it
+  const slots = $("listen-slots");
+  slots.innerHTML = "";
+  [...word].forEach((_, i) => {
+    const slot = document.createElement("div");
+    slot.className = "slot missing";
+    slot.dataset.index = i;
+    slots.appendChild(slot);
+  });
+
+  // Scrambled tiles of the word's own letters
+  const tiles = $("listen-tiles");
+  tiles.innerHTML = "";
+  shuffle([...word]).forEach((letter) => {
+    const btn = document.createElement("button");
+    btn.className = "letter-btn";
+    btn.textContent = letter;
+    btn.onclick = () => onTileTap(btn, letter, word);
+    tiles.appendChild(btn);
+  });
+
+  speak(word); // dictate the word
+}
+
+function onTileTap(btn, letter, word) {
+  if (locked) return;
+  if (letter === word[fillIndex]) {
+    playSound(true);
+    btn.classList.add("used");
+    const slot = document.querySelector(`#listen-slots .slot[data-index="${fillIndex}"]`);
+    slot.textContent = letter;
+    slot.classList.remove("missing");
+    slot.classList.add("filled");
+    fillIndex++;
+
+    if (fillIndex >= word.length) {
+      locked = true;
+      score++;
+      $("listen-score").textContent = `⭐ ${score}`;
+      cheerAt("listen-cheer", CHEERS[Math.floor(Math.random() * CHEERS.length)]);
+      burstConfetti(20);
+      speak(word); // confirm by saying the finished word
+      setTimeout(() => {
+        wordIndex++;
+        nextListenWord();
+      }, 1800);
+    }
+  } else {
+    playSound(false);
+    btn.classList.add("wrong");
+    cheerAt("listen-cheer", TRY_AGAIN[Math.floor(Math.random() * TRY_AGAIN.length)]);
+    setTimeout(() => btn.classList.remove("wrong"), 500);
+  }
+}
+
+function cheerAt(id, msg) {
+  const el = $(id);
+  el.textContent = msg;
+  el.classList.remove("show");
+  void el.offsetWidth;
+  el.classList.add("show");
 }
 
 // ---------- Reading practice ----------
@@ -298,15 +392,21 @@ function playSound(isCorrect) {
 // ---------- Wire up buttons ----------
 $("back-btn").onclick = () => showScreen("chapter-screen");
 $("home-btn").onclick = () => showScreen("chapter-screen");
-$("play-again-btn").onclick = () => startChapter(currentChapter);
+$("play-again-btn").onclick = () =>
+  mode === "listen" ? startListen(currentChapter) : startChapter(currentChapter);
 
 $("mode-test").onclick = () => setMode("test");
 $("mode-read").onclick = () => setMode("read");
+$("mode-listen").onclick = () => setMode("listen");
 function setMode(m) {
   mode = m;
   $("mode-test").classList.toggle("selected", m === "test");
   $("mode-read").classList.toggle("selected", m === "read");
+  $("mode-listen").classList.toggle("selected", m === "listen");
 }
+
+$("listen-back-btn").onclick = () => { speechSynthesis.cancel(); showScreen("chapter-screen"); };
+$("listen-replay-btn").onclick = () => speak(wordQueue[wordIndex].word);
 
 $("read-back-btn").onclick = () => { speechSynthesis.cancel(); showScreen("chapter-screen"); };
 $("say-word-btn").onclick = () => speak(currentChapter.words[readIndex].word);
